@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Christophe de Pretto</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #000;
+      color: #ff7a00;
+    }
+    header {
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #ff7a00;
+    }
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #ff7a00;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #ffa64d;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Christophe de Pretto</h1>
+    <nav>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#animation">Animation</a>
+    </nav>
+  </header>
+
+  <div class="container" id="portfolio">
+    <h2>Portfolio</h2>
+    <p>Ajoutez ici vos projets, images, descriptions...</p>
+  </div>
+
+  <div class="container" id="animation">
+    <h2>Animation</h2>
+    <p>Voici un exemple d’animation qui tourne en boucle (remplacez le fichier par le vôtre) :</p>
+    <video src="votre-animation.mp4" autoplay loop muted style="max-width:100%; border:1px solid #ff7a00; border-radius:10px;"></video>
+  </div>
+</body>
+</html>
